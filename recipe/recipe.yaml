@@ -2,7 +2,7 @@ schema_version: 1
 
 context:
   version: "6.0"
-  deb_patchset: 31
+  deb_patchset: 32
 
 package:
   name: unzip
@@ -13,11 +13,11 @@ source:
     sha256: 036d96991646d0449ed0aa952e4fbe21b476ce994abc276e49d30e686708bd37
   # deb.debian.org drops a patchset once Debian uploads the next one, so use
   # the snapshot of the pool from when it was published.
-  - url: https://snapshot.debian.org/archive/debian/20260810T202458Z/pool/main/u/unzip/unzip_${{ version }}-${{ deb_patchset }}.debian.tar.xz
-    sha256: d7dc23f5254c6711dc05f467e70236cfd50a7931001c6152904474b19f295c38
+  - url: https://snapshot.debian.org/archive/debian/20261117T203056Z/pool/main/u/unzip/unzip_${{ version }}-${{ deb_patchset }}.debian.tar.xz
+    sha256: b84bd393d0ff68740a013b9f82d4538cefaa6f293ae2741c143d0feff2a136f4
 
 build:
-  number: 5
+  number: 6
   skip: win
 
 requirements:
